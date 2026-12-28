@@ -1,0 +1,307 @@
+# Italiano (Italian). Format: see _template.txt.
+
+
+# --- F010 ---
+F010_000 = Qualche giorno dopo...
+F010_010 = Tutti i casi recenti devono essere collegati in qualche modo.
+F010_020 = Ma non riesco proprio a capire come.
+F010_030 = La comparsa di Joe Fang complica ancora di più le cose.
+F010_040 = Non sarà facile, questo è certo.
+F010_050 = Quando avremo tutti i pezzi del puzzle, di sicuro
+F010_051 = troveremo il modo di metterli insieme.
+F010_060 = Sembra che avremo parecchio da fare per un po', eh?
+F010_070 = Già... Ma posso aiutarvi. Lasciatemi restare con voi per un po'.
+F010_080 = Mi sembra giusto.
+F010_090 = Lascia perdere Rage,\npuoi essere tu la mia nuova partner!
+
+# --- E010 ---
+E010_000 = Mi dispiace... Sembra che dovrete fare degli straordinari.
+E010_010 = Abbiamo localizzato la loro base sotterranea principale.
+E010_020 = Ho bisogno che entriate.
+E010_030 = Janet!
+E010_040 = Avvio hackeraggio...
+E010_050 = OK!
+E010_060 = Buona fortuna!
+E010_070 = Ricevuto!
+E010_080 = C'è una taglia sulla tua testa...
+E010_090 = Non andrete oltre!
+E010_100 = T-tu sei...
+E010_110 = Urghhhh!
+
+# --- E020 ---
+E020_000 = Qui c'è qualcosa che non va...
+E020_010 = Stai pensando quello che penso io?
+E020_020 = Fang!
+E020_030 = Prendetelo!
+
+# --- E030 ---
+E030_000 = Virtua... Virtua Cops?
+E030_010 = Rage... Smarty...
+E030_020 = Ma che...?
+E030_030 = È quello il corpo principale?!
+E030_040 = Deve esserlo!
+E030_070 = RAGE!
+
+# --- E050 ---
+E050_000 = Presto!
+E050_010 = Uscite di lì, subito!
+
+# --- E060 ---
+E060_000 = La base militare è collegata a una grande organizzazione criminale.
+E060_010 = E non è tutto... L'azienda farmaceutica e la banca degli altri casi
+E060_011 = sembrano tutte legate alla stessa organizzazione.
+E060_020 = Vuoi dire che Fang era controllato da loro?
+E060_030 = Hanno combinato DNA di dinosauro e umano per creare... un mostro.
+E060_040 = Non possiamo lasciarglielo fare!
+E060_050 = Dobbiamo fermarli prima che sia troppo tardi!
+E060_060 = ... Giusto?
+E060_070 = Andiamo!
+
+# --- H010 ---
+H010_000 = Questa base militare non risponde più alle comunicazioni.
+H010_010 = Sarà una missione di ricognizione non ufficiale.
+H010_020 = Pensate che sia stata conquistata?
+H010_030 = Non lo sappiamo ancora. Ma è quello che scoprirete.
+H010_040 = Ah, e vengo anch'io con voi. Per occuparmi dei disturbatori, sapete.
+H010_050 = Ci servirà tutto l'aiuto possibile!
+H010_060 = Potete contare su di me.
+H010_070 = Ehi, e io?
+
+# --- H025 ---
+H025_000 = Hmm...\nsiete tutti insieme...
+H025_010 = I dati non mostravano la vostra vera forza...
+
+# --- H030 ---
+H030_000 = Intruso rilevato!
+H030_010 = Tutto il personale di sicurezza all'ingresso sotterraneo E-177!
+H030_020 = Blocco dell'area E-205!
+H030_030 = La sezione D è stata bloccata!
+H030_040 = Un momento.
+H030_050 = Cambio di piano.
+H030_051 = Torniamo in superficie.
+H030_060 = Sembra che dovremo farci strada combattendo!
+
+# --- H050 ---
+H050_000 = Con calma!\nHai un solo colpo!
+
+# --- H060 ---
+H060_000 = Sta arrivando qualcosa!
+H060_010 = Fang!
+H060_020 = N-non può essere...
+H060_030 = Joe Fang?
+H060_040 = Che succede? Doveva essere morto!
+H060_050 = Non può essere vivo!
+H060_060 = Concentratevi, ragazzi. Non c'è tempo per discutere.
+
+# --- H070 ---
+H070_000 = L'abbiamo preso?
+H070_010 = È morto??
+H070_020 = Ottimo lavoro, ragazzi!
+H070_030 = Da qui in poi se ne occupa l'esercito.
+H070_031 = Tornate a casa!
+H070_040 = ... Hmph!
+H070_050 = ... Andiamo.
+H070_060 = Joe Fang... Si dice che sia stato ucciso dalle forze Virtua Cop
+H070_061 = 5 anni fa. Tuttavia, un confronto con gli archivi indica
+H070_062 = che c'è il 99,97% di probabilità che... fosse davvero lui.
+H070_070 = Allora era Fang!
+H070_080 = Joe Fang... di nuovo.
+H070_090 = Dev'essere un brutto scherzo del destino.
+H070_100 = Hmph!
+H070_110 = Se era davvero Fang, cosa ci faceva lì?
+H070_120 = E perché ha deciso di tornare proprio ora?
+H070_130 = Dietro a tutto questo deve esserci qualcuno...
+H070_140 = Scoprite cosa sta succedendo e fate rapporto.
+
+# --- H080 ---
+H080_000 = Annullate la missione!
+H080_010 = La situazione è fuori controllo. Richiedo rinforzi.
+H080_020 = Uscite di lì, SUBITO!
+H080_030 = Ci hanno riferito che l'esercito ha messo in sicurezza la base.
+H080_040 = Però sul posto non c'è traccia di Joe Fang.
+H080_050 = Fang...
+H080_060 = Joe Fang... di nuovo.
+H080_061 = Dev'essere un brutto scherzo del destino.
+H080_070 = Hmph!
+H080_080 = Se era davvero Fang, cosa ci faceva lì?
+H080_090 = E perché ha deciso di tornare proprio ora?
+H080_100 = Dietro a tutto questo deve esserci qualcuno...
+H080_110 = Scoprite cosa sta succedendo e fate rapporto.
+
+# --- N010 ---
+N010_000 = Questa è la situazione.
+N010_010 = Dirigetevi sul posto.
+N010_020 = Bene, siete arrivati.
+N010_030 = Mettetevi in posizione.
+N010_040 = Codice operazione B-126.
+N010_050 = La polizia locale vi
+N010_051 = supporterà in questa missione.
+N010_060 = Entrate dalla porta\na destra.
+N010_070 = Ricevuto?
+
+# --- N040 ---
+N040_000 = Sta cercando i dati...?
+N040_010 = Il mio lavoro qui è finito.
+
+# --- N050 ---
+N050_000 = Non perdetelo!
+N050_040 = È a circa un isolato, sulla 16ª Avenue...
+N050_060 = Hanno bisogno del vostro supporto!
+N050_070 = Aspettate! Rilevo qualcosa di strano più avanti...
+N050_071 = Sta arrivando qualcosa!\nAttenzione!
+
+# --- N055 ---
+N055_000 = Dov'è lei?
+N055_010 = Ci sapete fare...
+
+# --- N080 ---
+N080_000 = Il nemico si è spostato nella stazione della metropolitana.
+N080_010 = Laggiù ci sono ancora molti civili.
+N080_020 = State attenti.
+N080_030 = Ricevuto!
+
+# --- N090 ---
+N090_000 = Ce l'avete fatta.\nSono davvero colpito.
+N090_010 = Forza!
+
+# --- N100 ---
+N100_000 = Tu. ...
+N100_010 = Vi mostrerò di cosa sono fatte le leggende.
+
+# --- N110 ---
+N110_000 = State bene tutti e due?!
+N110_010 = Accidenti, non c'è da stupirsi che siate Virtua Cops.
+N110_020 = Fiu. Avete dato proprio spettacolo.
+N110_030 = Lasciate il resto alla polizia locale.
+N110_040 = Unità Virtua Cop, ritiratevi dalla zona.
+N110_050 = Abbiamo recuperato il microchip rubato alla banca.
+N110_060 = Il microchip conteneva un'analisi di materiale genetico di dinosauri.
+N110_070 = I dati corrispondono ai registri di trasmissione.
+N110_080 = Dinosauri? Geni?\nMa di cosa stai parlando???
+N110_090 = Non è chiaro perché, ma al nemico servivano quei dati...
+N110_100 = Beh, ora tocca a voi
+N110_101 = scoprire cosa vogliono farne!
+
+# --- N120 ---
+N120_000 = Per gli altri concorrenti, abbiamo questo grazioso regalo d'addio!
+N120_010 = Spero che vi piacciano i fuochi d'artificio!
+N120_020 = Abbiamo messo in sicurezza il treno.
+N120_030 = La polizia locale ha bloccato la ferrovia.
+N120_040 = Inseguimento terminato.\nMissione compiuta.
+N120_045 = ... Pare che il microchip sia stato rubato in questo incidente.    # (Japanese only)
+N120_050 = Inoltre, un hacker è entrato nel sistema durante l'analisi dei registri.
+N120_060 = Tutti i dati del terminale sono stati distrutti.
+N120_070 = Accidenti!
+N120_080 = Quindi hanno cancellato tutte le prove, eh?
+N120_090 = Beh... Credo che dovremo ricominciare da zero.
+
+# --- S010 ---
+S010_000 = Questa è l'azienda farmaceutica occupata un'ora fa.
+S010_010 = Questa linea indica il vostro percorso d'ingresso.
+S010_020 = Il vostro obiettivo è mettere in sicurezza il centro di ricerca.
+S010_030 = Come sempre, non possiamo contare sul supporto della polizia locale.
+S010_035 = L'edificio ha vetri antiproiettile che non si possono
+S010_036 = sfondare con le armi normali.
+S010_038 = Dovrete usare esplosivo plastico per aprirvi un varco nell'edificio.
+S010_040 = Ora siamo sopra l'obiettivo.
+S010_050 = Inizio discesa.
+S010_060 = Niente esibizioni stavolta!
+
+# --- S025 ---
+S025_000 = Il nemico ci ha individuati e sta venendo a intercettarci.
+S025_010 = Mantenete la posizione e non fatevi circondare.
+S025_020 = Ricevuto!
+
+# --- S035 ---
+S035_000 = Apro la porta.\nUn attimo...
+S035_010 = OK. È aperta.\nIl vostro obiettivo è davanti a voi.
+
+# --- S040 ---
+S040_000 = Il centro di ricerca è oltre quella porta. Attenti!
+S040_010 = Ricevuto.
+S040_020 = La tua vita finisce qui...
+S040_030 = Sei morto...
+
+# --- S060 ---
+S060_000 = Non vi aspettavo così presto...
+S060_010 = È ora di divertirsi un po'!\nEh eh eh eh...
+
+# --- S070 ---
+S070_000 = Forza!
+S070_010 = Sembra che abbiate voglia di morire...\nDesiderio esaudito!!!
+
+# --- S080 ---
+S080_000 = Fermi!
+S080_010 = Ottimo lavoro!\nLasciate a noi il resto.
+S080_020 = Missione compiuta!\nIl vostro lavoro qui è finito.
+S080_021 = Al resto penserà la polizia locale.
+S080_030 = È stato rubato un campione di cellule geneticamente modificate
+S080_031 = dall'azienda farmaceutica.
+S080_040 = Secondo gli scienziati, le cellule possono servire per la clonazione
+S080_041 = e anche per creare chimere viventi.
+S080_045 = Ho la sensazione che non sia un semplice furto...
+S080_050 = Per ora è tutto.
+S080_060 = Oggi avete fatto un buon lavoro.
+S080_070 = Andate a casa a riposare! Ve lo siete meritato.
+
+# --- S090 ---
+S090_010 = Tempo scaduto!
+S090_020 = Accidenti!! L'abbiamo perso...
+S090_030 = Il centro di ricerca è stato messo in sicurezza.
+S090_040 = La vostra missione è compiuta.
+S090_050 = Peccato che vi siate fatti sfuggire il capo.
+S090_060 = Non siamo ancora riusciti
+S090_061 = a rintracciare il capo.
+S090_070 = La polizia locale si occupa del caso.
+S090_080 = Per ora è tutto quello che sappiamo.
+S090_090 = Bene. Ottimo lavoro, ragazzi.
+S090_100 = Tornate in servizio.
+
+
+# --- Words in the game's pictures ---
+RELOAD_HINT = Punta l'arma fuori dallo schermo!
+TUTORIAL_FIRE = Vi attende una minaccia pericolosa.\nPremete il pedale per sparare!
+TUTORIAL_PEDAL = Premete il pedale!
+
+# --- Come si gioca ---
+HOWTO_00 = Durante il gioco affronterai\nsequenze "E·S Attack".
+HOWTO_01 = Colpisci tutti i bersagli\nprima che scada il tempo.
+HOWTO_02 = In alcuni E·S Attack\ncerti bersagli vanno\ncolpiti più volte. Spara\nfinché il loro indicatore\nnon arriva a zero.
+HOWTO_03 = Negli E·S Attack contano\nvelocità e precisione.
+HOWTO_05 = Premi il pedale per attivare\nla "E·S Mode".
+HOWTO_06 = La E·S Mode affina per poco\ni tuoi sensi e i tuoi riflessi:\ntutto intorno a te sembra\nmuoversi al rallentatore.
+HOWTO_07 = In questa modalità puoi vedere\nperfino i proiettili nemici\nin arrivo.
+HOWTO_08 = Attento ai proiettili segnati\nin rosso: quelli ti colpiranno.\nPuoi abbatterli prima\nche ti raggiungano.
+HOWTO_09 = La E·S Mode consuma energia E·S.\nQuella che ti resta è indicata\ndall'indicatore E·S.
+HOWTO_10 = Con l'indicatore E·S vuoto\nnon puoi usare la E·S Mode.
+HOWTO_11 = Sconfiggendo i nemici recuperi\nun po' di energia E·S.
+HOWTO_13 = Se {colpisci per errore}\npoliziotti o civili,
+HOWTO_14 = perdi anche una vita.
+HOWTO_15 = Finite le vite, la partita è finita.
+HOWTO_16 = Vite
+HOWTO_17 = Quando finisci\nle munizioni,
+HOWTO_18 = punta l'arma fuori\ndallo schermo
+HOWTO_19 = e si\nricaricherà.
+HOWTO_20 = Ricarica
+HOWTO_21 = {Il mirino automatico}\nindividua i nemici da solo.
+HOWTO_22 = Se il mirino è {rosso},\nil colpo nemico ti colpirà.
+HOWTO_23 = Ogni colpo subito ti costa una vita.
+HOWTO_24 = Mirino
+HOWTO_25 = Spara alle {casse oggetto}
+HOWTO_26 = per ottenere {vite} o {armi speciali}.
+HOWTO_27 = Le {armi speciali} raccolte\nvengono equipaggiate subito.
+HOWTO_28 = Premi {il tasto cambio arma}
+HOWTO_29 = per cambiare arma.
+HOWTO_30 = Se il nemico ti colpisce\nmentre hai un'arma speciale,
+HOWTO_31 = perdi l'arma speciale.
+HOWTO_32 = Le armi speciali hanno\nmunizioni limitate,
+HOWTO_33 = quindi cambia arma\nin base alla situazione.
+HOWTO_34 = Cambio arma
+
+# --- Altre immagini ---
+CALIB_TITLE = Regolazione del mirino della pistola
+CALIB_HINT = Mira al centro del bersaglio e spara
+CALIB_ATTRACT = Calibrazione: a partita iniziata, punta lo schermo e premi il pedale.
+NAME_ENTRY = Il pedale scorre le lettere.\nIl tasto cambio arma inverte la direzione.
+QTE_1 = Colpisci i bersagli in tempo!
+QTE_2 = Un errore in missione è fatale!
