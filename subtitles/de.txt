@@ -1,0 +1,265 @@
+# Deutsch (German). Format: see _template.txt.
+
+
+# --- F010 ---
+F010_000 = Ein paar Tage später ...
+F010_010 = Die letzten Fälle müssen irgendwie zusammenhängen.
+F010_020 = Aber ich komme einfach nicht darauf, wie.
+F010_030 = Dass Joe Fang aufgetaucht ist, macht es noch komplizierter.
+F010_040 = Das wird nicht einfach, so viel steht fest.
+F010_050 = Sobald wir alle Teile des Puzzles haben, finden wir sicher
+F010_051 = einen Weg, sie zusammenzusetzen.
+F010_060 = Sieht so aus, als hätten wir eine Weile alle Hände voll zu tun, was?
+F010_070 = Ja ... Aber ich kann helfen. Lasst mich eine Weile bei euch bleiben.
+F010_080 = Klingt gut.
+F010_090 = Vergiss Rage,\ndu kannst meine neue Partnerin sein!
+
+# --- E010 ---
+E010_000 = Tut mir leid ... Sieht so aus, als müsstet ihr Überstunden machen.
+E010_010 = Wir haben ihre unterirdische Hauptanlage gefunden.
+E010_020 = Ihr müsst da rein.
+E010_030 = Janet!
+E010_040 = Starte Hackangriff ...
+E010_050 = OK!
+E010_060 = Viel Glück!
+E010_070 = Verstanden!
+E010_080 = Auf deinen Kopf ist ein Preis ausgesetzt ...
+E010_090 = Weiter kommt ihr nicht!
+E010_100 = D-du bist ...
+E010_110 = Urghhhh!
+
+# --- E020 ---
+E020_000 = Hier stimmt was nicht ...
+E020_010 = Denkst du, was ich denke?
+E020_020 = Fang!
+E020_030 = Schnappt ihn!
+
+# --- E030 ---
+E030_000 = Virtua ... Virtua Cops?
+E030_010 = Rage ... Smarty ...
+E030_020 = Was zum ...?
+E030_030 = Ist das der Hauptkörper?!
+E030_040 = Muss es sein!
+E030_070 = RAGE!
+
+# --- E050 ---
+E050_000 = Beeilt euch!
+E050_010 = Raus da, sofort!
+
+# --- E060 ---
+E060_000 = Die Militärbasis steht mit einer riesigen Verbrecherorganisation in Verbindung.
+E060_010 = Und das ist nicht alles ... Pharmakonzern und Bank aus den anderen Fällen
+E060_011 = scheinen alle mit derselben Organisation verbunden zu sein.
+E060_020 = Du meinst, Fang wurde von ihnen gesteuert?
+E060_030 = Sie haben Dino- und Menschen-DNA gekreuzt ... zu einem Monster.
+E060_040 = Damit dürfen sie nicht durchkommen!
+E060_050 = Wir müssen sie aufhalten, bevor es zu spät ist!
+E060_060 = ... Richtig?
+E060_070 = Los geht's!
+
+# --- H010 ---
+H010_000 = Diese Militärbasis antwortet nicht mehr auf Funksprüche.
+H010_010 = Das wird ein inoffizieller Aufklärungseinsatz.
+H010_020 = Glaubt ihr, sie wurde übernommen?
+H010_030 = Das wissen wir noch nicht. Aber genau das werdet ihr herausfinden.
+H010_040 = Ach, und ich komme mit. Wegen der Störsender, ihr wisst schon.
+H010_050 = Wir brauchen jede Hilfe, die wir kriegen können!
+H010_060 = Ihr könnt auf mich zählen.
+H010_070 = Hey, und was ist mit mir?
+
+# --- H025 ---
+H025_000 = Hmm ...\nihr seid alle zusammen ...
+H025_010 = Die Daten haben eure wahre Stärke nicht gezeigt ...
+
+# --- H030 ---
+H030_000 = Eindringling entdeckt!
+H030_010 = Alle Sicherheitskräfte zum unterirdischen Eingang E-177!
+H030_020 = Bereich E-205 wird abgeriegelt!
+H030_030 = Abschnitt D wurde abgeriegelt!
+H030_040 = Moment mal.
+H030_050 = Planänderung.
+H030_051 = Wir gehen an die Oberfläche.
+H030_060 = Sieht so aus, als müssten wir uns durchkämpfen!
+
+# --- H050 ---
+H050_000 = Ganz ruhig!\nDu hast nur einen Schuss!
+
+# --- H060 ---
+H060_000 = Da kommt was!
+H060_010 = Fang!
+H060_020 = D-das kann nicht sein ...
+H060_030 = Joe Fang?
+H060_040 = Was ist hier los? Der sollte doch tot sein!
+H060_050 = Der kann nicht mehr leben!
+H060_060 = Reißt euch zusammen, Jungs. Wir haben keine Zeit zum Streiten.
+
+# --- H070 ---
+H070_000 = Haben wir ihn erwischt?
+H070_010 = Ist er tot??
+H070_020 = Gute Arbeit, Leute!
+H070_030 = Ab hier übernimmt die Armee.
+H070_031 = Kommt nach Hause!
+H070_040 = ... Hmpf!
+H070_050 = ... Gehen wir.
+H070_060 = Joe Fang ... Er wurde angeblich von Virtua-Cop-Einheiten getötet,
+H070_061 = vor 5 Jahren. Ein Abgleich mit den Akten zeigt aber,
+H070_062 = dass es zu 99,97 % ... wirklich er war.
+H070_070 = Es war also Fang!
+H070_080 = Joe Fang ... schon wieder.
+H070_090 = Das muss eine kranke Laune des Schicksals sein.
+H070_100 = Hmpf!
+H070_110 = Wenn das wirklich Fang war, was hat er dort gemacht?
+H070_120 = Und warum ist er gerade jetzt zurückgekommen?
+H070_130 = Irgendjemand muss hinter all dem stecken ...
+H070_140 = Findet heraus, was los ist, und erstattet Bericht.
+
+# --- H080 ---
+H080_000 = Einsatz abbrechen!
+H080_010 = Die Lage ist außer Kontrolle. Ich fordere Verstärkung an.
+H080_020 = Raus da, SOFORT!
+H080_030 = Uns wurde gemeldet, dass die Armee die Basis gesichert hat.
+H080_040 = Von Joe Fang fehlt dort allerdings jede Spur.
+H080_050 = Fang ...
+H080_060 = Joe Fang ... schon wieder.
+H080_061 = Das muss eine kranke Laune des Schicksals sein.
+H080_070 = Hmpf!
+H080_080 = Wenn das wirklich Fang war, was hat er dort gemacht?
+H080_090 = Und warum ist er gerade jetzt zurückgekommen?
+H080_100 = Irgendjemand muss hinter all dem stecken ...
+H080_110 = Findet heraus, was los ist, und erstattet Bericht.
+
+# --- N010 ---
+N010_000 = So sieht's aus.
+N010_010 = Begebt euch zum Einsatzort.
+N010_020 = Gut, ihr seid da.
+N010_030 = Bezieht Stellung.
+N010_040 = Einsatzcode B-126.
+N010_050 = Die örtliche Polizei wird euch
+N010_051 = bei diesem Einsatz unterstützen.
+N010_060 = Geht durch die Tür\nauf der rechten Seite rein.
+N010_070 = Verstanden?
+
+# --- N040 ---
+N040_000 = Er ist hinter den Daten her ...?
+N040_010 = Meine Arbeit hier ist erledigt.
+
+# --- N050 ---
+N050_000 = Verliert ihn nicht!
+N050_040 = Er ist etwa einen Block entfernt, auf der 16th Avenue ...
+N050_060 = Sie brauchen eure Unterstützung!
+N050_070 = Wartet! Ich messe da vorne etwas Seltsames ...
+N050_071 = Da kommt was!\nVorsicht!
+
+# --- N055 ---
+N055_000 = Wo ist sie?
+N055_010 = Ihr habt was drauf ...
+
+# --- N080 ---
+N080_000 = Der Feind hat sich in die U-Bahn-Station zurückgezogen.
+N080_010 = Da unten sind noch viele Zivilisten.
+N080_020 = Seid vorsichtig.
+N080_030 = Verstanden!
+
+# --- N090 ---
+N090_000 = Ihr habt es geschafft.\nIch bin beeindruckt.
+N090_010 = Na los!
+
+# --- N100 ---
+N100_000 = Du. ...
+N100_010 = Ich zeige euch, woraus Legenden gemacht sind.
+
+# --- N110 ---
+N110_000 = Seid ihr beide OK?!
+N110_010 = Mann, kein Wunder, dass ihr Virtua Cops seid.
+N110_020 = Puh. Ihr habt ja eine richtige Show abgezogen.
+N110_030 = Überlasst den Rest der örtlichen Polizei.
+N110_040 = Virtua-Cop-Einheit, bitte zieht euch aus dem Gebiet zurück.
+N110_050 = Wir haben den Mikrochip sichergestellt, der aus der Bank gestohlen wurde.
+N110_060 = Auf dem Mikrochip war eine Analyse von Dinosaurier-Erbgut.
+N110_070 = Die Daten stimmen mit den Übertragungsprotokollen überein.
+N110_080 = Dinosaurier? Gene?\nWovon redest du???
+N110_090 = Unklar, warum, aber der Feind brauchte die Daten für irgendetwas ...
+N110_100 = Tja, jetzt liegt es an euch
+N110_101 = herauszufinden, was sie damit vorhaben!
+
+# --- N120 ---
+N120_000 = Für unsere anderen Kandidaten haben wir dieses hübsche Abschiedsgeschenk!
+N120_010 = Ich hoffe, ihr mögt Feuerwerk!
+N120_020 = Wir haben den Zug gesichert.
+N120_030 = Die örtliche Polizei hat die Bahnstrecke gesperrt.
+N120_040 = Verfolgung beenden.\nEinsatz erfüllt.
+N120_045 = ... Bei diesem Vorfall wurde anscheinend der Mikrochip gestohlen.    # (Japanese only)
+N120_050 = Außerdem drang bei der Analyse der Protokolle ein Hacker ins System ein.
+N120_060 = Alle Daten auf dem Terminal wurden zerstört.
+N120_070 = Mist!
+N120_080 = Sie haben also alle Beweise vernichtet, was?
+N120_090 = Tja ... dann fangen wir wohl wieder von vorne an.
+
+# --- S010 ---
+S010_000 = Das ist der Pharmakonzern, der vor einer Stunde besetzt wurde.
+S010_010 = Diese Linie zeigt euren Weg hinein.
+S010_020 = Euer Ziel ist es, die Forschungsanlage zu sichern.
+S010_030 = Wie immer gibt es keine Unterstützung von der örtlichen Polizei.
+S010_035 = Das Zielgebäude hat Panzerglas, das man
+S010_036 = mit normalen Waffen nicht durchschießen kann.
+S010_038 = Sprengt euch mit Plastiksprengstoff einen Weg ins Gebäude.
+S010_040 = Wir sind jetzt über dem Ziel.
+S010_050 = Leite Sinkflug ein.
+S010_060 = Diesmal keine Angeberei!
+
+# --- S025 ---
+S025_000 = Der Feind hat uns entdeckt und versucht, uns abzufangen.
+S025_010 = Haltet eure Stellung und lasst euch nicht einkreisen.
+S025_020 = Verstanden!
+
+# --- S035 ---
+S035_000 = Ich öffne die Tür.\nMoment ...
+S035_010 = OK. Sie ist offen.\nEuer Ziel liegt vor euch.
+
+# --- S040 ---
+S040_000 = Hinter dieser Tür ist die Forschungsanlage. Seid vorsichtig!
+S040_010 = Verstanden.
+S040_020 = Hier endet dein Leben ...
+S040_030 = Gleich bist du tot ...
+
+# --- S060 ---
+S060_000 = So früh hab ich euch nicht erwartet ...
+S060_010 = Zeit für ein bisschen Spaß!\nHe he he he ...
+
+# --- S070 ---
+S070_000 = Na los!
+S070_010 = Ihr habt wohl Todessehnsucht ...\nWunsch gewährt!!!
+
+# --- S080 ---
+S080_000 = Keine Bewegung!
+S080_010 = Gute Arbeit!\nDen Rest übernehmen wir.
+S080_020 = Einsatz erfüllt!\nEure Arbeit hier ist erledigt.
+S080_021 = Den Rest übernimmt die örtliche Polizei.
+S080_030 = Eine genmanipulierte Zellprobe wurde gestohlen,
+S080_031 = und zwar aus dem Pharmakonzern.
+S080_040 = Laut den Wissenschaftlern lassen sich die Zellen zum Klonen verwenden
+S080_041 = und auch, um lebende Chimären zu erschaffen.
+S080_045 = Ich hab das Gefühl, das ist kein einfacher Einbruch ...
+S080_050 = Das wär's fürs Erste.
+S080_060 = Ihr habt heute gute Arbeit geleistet.
+S080_070 = Geht nach Hause und ruht euch aus! Ihr habt es euch verdient.
+
+# --- S090 ---
+S090_010 = Die Zeit ist um!
+S090_020 = Mist!! Er ist uns entwischt ...
+S090_030 = Die Forschungsanlage wurde gesichert.
+S090_040 = Euer Einsatz ist erfüllt.
+S090_050 = Schade nur, dass euch der Anführer entkommen ist.
+S090_060 = Wir konnten den Anführer immer noch nicht
+S090_061 = aufspüren.
+S090_070 = Die örtliche Polizei kümmert sich um den Fall.
+S090_080 = Mehr wissen wir im Moment nicht.
+S090_090 = Na gut. Gute Arbeit, Leute.
+S090_100 = Zurück an die Arbeit.
+
+
+# --- Words in the game's pictures ---
+RELOAD = NACHLADEN
+RELOAD_HINT = Richte die Waffe vom Bildschirm weg!
+TUTORIAL_FIRE = Vor euch lauert eine gefährliche Bedrohung.\nTretet aufs Pedal, um zu feuern!
+TUTORIAL_PEDAL = Tretet aufs Pedal!
