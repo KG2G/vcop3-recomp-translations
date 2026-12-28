@@ -3,7 +3,7 @@
 import pathlib, re, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
-line_re = re.compile(r'^([A-Z][0-9]{3}_[0-9]{3}) =(?: (.*))?$')
+line_re = re.compile(r'^([A-Z][0-9]{3}_[0-9]{3}|[A-Z][A-Z0-9_]*) =(?: (.*))?$')
 template = root / 'subtitles' / '_template.txt'
 known = [m.group(1) for m in map(line_re.match, template.read_text('utf-8').splitlines()) if m]
 problems = 0
@@ -41,6 +41,6 @@ for path in sorted((root / 'subtitles').glob('*.txt')):
             filled += 1
             if len(val) > 400:
                 bad(path, n, 'very long subtitle (over 400 characters)')
-    print(f'{path.name}: {filled} of {len(known)} subtitles translated')
+    print(f'{path.name}: {filled} of {len(known)} texts translated')
 
 sys.exit(1 if problems else 0)

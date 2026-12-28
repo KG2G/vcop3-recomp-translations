@@ -2,6 +2,7 @@
 # and write each subtitle after its "=". Leave a line empty to keep the game's own subtitle there.
 # A line break inside a subtitle: \n. Lines starting with # are comments.
 # IDs marked (Japanese only) exist only in the Japanese version of the game.
+# Words in the game's own pictures (at the end) are named; keep them short, they're squeezed to fit.
 
 
 # --- F010 ---
@@ -259,3 +260,6 @@ S090_070 =
 S090_080 = 
 S090_090 = 
 S090_100 =
+
+# --- Words in the game's pictures ---
+RELOAD =    # the big blinking word when the gun is empty

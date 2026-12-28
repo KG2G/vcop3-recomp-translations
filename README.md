@@ -14,7 +14,8 @@ Work in progress: the game side isn't released yet.
 
 ## Files
 
-- `subtitles/_template.txt`: every subtitle ID, empty. Copy it to start a language.
+- `subtitles/_template.txt`: every subtitle ID and every word in the game's pictures (like `RELOAD`), empty. Copy it
+  to start a language.
 - `subtitles/<code>.txt`: one language each, named by its code: `de`, `fr`, `es`, `it`, `ja`, `ko`, ...
 
 ## Format
@@ -30,6 +31,7 @@ N010_020 =
 - `\n` starts a new line inside a subtitle.
 - An empty line keeps the game's own subtitle there, so a language can be filled in bit by bit.
 - IDs marked "(Japanese only)" in the template exist only in the Japanese version of the game.
+- Named entries (`RELOAD = ...`) are words drawn in the game's own pictures, in the game's style; keep them short.
 
 ## Translating
 
