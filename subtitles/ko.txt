@@ -305,3 +305,13 @@ CALIB_ATTRACT = 보정: 게임을 시작한 뒤 총을 화면에 겨누고 페�
 NAME_ENTRY = 페달로 글자를 넘깁니다.\n무기 변경 버튼으로 방향이 바뀝니다.
 QTE_1 = 제때 표적을 맞혀라!
 QTE_2 = 임무 중 실수는 치명적이다!
+
+# --- Big words ---
+RELOAD = 재장전
+OPERATION = 작전
+EXCELLENT = 대성공
+GOOD = 성공
+FAILED = 실패
+GAME_OVER = 게임 오버
+CONTINUE = 계속?
+PRESS_START_BUTTON = 스타트 버튼을 누르세요

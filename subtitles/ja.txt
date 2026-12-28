@@ -1,0 +1,12 @@
+# 日本語 (Japanese). Format: see _template.txt.
+# The subtitles and most pictures: the game's own Japanese version. Here only the words it keeps in English.
+
+# --- Big words ---
+RELOAD = リロード
+OPERATION = 作戦
+EXCELLENT = 大成功
+GOOD = 成功
+FAILED = 失敗
+GAME_OVER = ゲームオーバー
+CONTINUE = コンティニュー？
+PRESS_START_BUTTON = スタートボタンを押してください

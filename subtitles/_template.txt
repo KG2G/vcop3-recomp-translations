@@ -309,3 +309,12 @@ CALIB_ATTRACT =    # attract mode, one long line: to calibrate, point the gun at
 NAME_ENTRY =    # name entry, two lines (\n): the pedal steps through the letters; the weapon change button turns the direction round
 QTE_1 =    # the QTE panel's first bar: shoot the sights in time!
 QTE_2 =    # its second bar: a mistake in a real fight is deadly!
+
+# --- Big words ---
+OPERATION =    # the mission result's first word (the result follows: EXCELLENT, GOOD or FAILED)
+EXCELLENT =    # the best mission result
+GOOD =    # a passed mission
+FAILED =    # a failed mission
+GAME_OVER =    # the end of the game
+CONTINUE =    # asked over the countdown when all lives are lost (keep its question mark)
+PRESS_START_BUTTON =    # the attract mode's invitation to press the start button (keep it short: a small line)

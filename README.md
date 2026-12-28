@@ -12,17 +12,17 @@ Only the subtitle IDs (like `N010_000`) and the translations people write.
 ## Using them
 
 The vcop3-recomp launcher downloads the pack for its language setting from here (Game files), into
-`translations/<code>.txt` in the install folder. The game is in English without one; Japanese needs none (the game's
-own Japanese version is used).
+`translations/<code>.txt` in the install folder. The game is in English without one. Japanese plays the game's own
+Japanese version; its pack holds only the words that version keeps in English.
 
-Languages: Deutsch (`de`), Français (`fr`), Español (`es`), Italiano (`it`), 한국어 (`ko`), Русский (`ru`),
+Languages: Deutsch (`de`), Français (`fr`), Español (`es`), Italiano (`it`), 日本語 (`ja`), 한국어 (`ko`), Русский (`ru`),
 简体中文 (`zh`). They are machine-assisted first versions: corrections from native speakers are welcome.
 
 ## Files
 
 - `subtitles/_template.txt`: every subtitle ID and every word in the game's pictures (like `RELOAD`), empty. Copy it
   to start a language.
-- `subtitles/<code>.txt`: one language each, named by its code: `de`, `fr`, `es`, `it`, `ko`, `ru`, `zh`, ...
+- `subtitles/<code>.txt`: one language each, named by its code: `de`, `fr`, `es`, `it`, `ja`, `ko`, `ru`, `zh`, ... (`ja`: only the words the Japanese version keeps in English)
 
 ## Format
 

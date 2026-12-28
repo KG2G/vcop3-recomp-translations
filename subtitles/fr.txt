@@ -305,3 +305,13 @@ CALIB_ATTRACT = Calibrage : une fois en jeu, visez l'écran et appuyez sur la p
 NAME_ENTRY = La pédale fait défiler les lettres.\nLe bouton de changement d'arme inverse le sens.
 QTE_1 = Touchez les cibles à temps !
 QTE_2 = Une erreur en mission est fatale !
+
+# --- Big words ---
+RELOAD = RECHARGER
+OPERATION = OPÉRATION
+EXCELLENT = EXCELLENT
+GOOD = BIEN
+FAILED = ÉCHEC
+GAME_OVER = FIN DE PARTIE
+CONTINUE = CONTINUER ?
+PRESS_START_BUTTON = APPUYEZ SUR START

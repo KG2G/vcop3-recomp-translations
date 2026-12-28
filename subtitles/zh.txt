@@ -305,3 +305,13 @@ CALIB_ATTRACT = 校准：开始游戏后，将枪对准屏幕并踩下踏板。
 NAME_ENTRY = 踩踏板可切换字母。\n按换武器按钮可改变方向。
 QTE_1 = 及时击中目标！
 QTE_2 = 任务中的失误是致命的！
+
+# --- Big words ---
+RELOAD = 装弹
+OPERATION = 行动
+EXCELLENT = 大成功
+GOOD = 成功
+FAILED = 失败
+GAME_OVER = 游戏结束
+CONTINUE = 继续？
+PRESS_START_BUTTON = 请按开始键
