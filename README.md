@@ -11,7 +11,7 @@ Only the subtitle IDs (like `N010_000`) and the translations people write.
 
 ## Using them
 
-The vcop3-recomp launcher downloads the pack for its menu language from here (Game files: "translation pack"), into
+The vcop3-recomp launcher downloads the pack for its language setting from here (Game files), into
 `translations/<code>.txt` in the install folder. The game is in English without one; Japanese needs none (the game's
 own Japanese version is used).
 
