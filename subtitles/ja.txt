@@ -10,3 +10,5 @@ FAILED = 失敗
 GAME_OVER = ゲームオーバー
 CONTINUE = コンティニュー？
 PRESS_START_BUTTON = スタートボタンを押してください
+HOLD_YOUR_FIRE = 撃つな
+PRESS_START_TO_SKIP = スタートでスキップ

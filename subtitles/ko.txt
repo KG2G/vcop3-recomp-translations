@@ -315,3 +315,5 @@ FAILED = 실패
 GAME_OVER = 게임 오버
 CONTINUE = 계속?
 PRESS_START_BUTTON = 스타트 버튼을 누르세요
+HOLD_YOUR_FIRE = 사격 중지
+PRESS_START_TO_SKIP = 스타트로 건너뛰기

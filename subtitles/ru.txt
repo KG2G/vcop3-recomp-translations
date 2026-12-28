@@ -315,3 +315,5 @@ FAILED = ПРОВАЛ
 GAME_OVER = КОНЕЦ ИГРЫ
 CONTINUE = ПРОДОЛЖИТЬ?
 PRESS_START_BUTTON = НАЖМИТЕ START
+HOLD_YOUR_FIRE = НЕ СТРЕЛЯТЬ
+PRESS_START_TO_SKIP = START — ПРОПУСТИТЬ
