@@ -263,3 +263,6 @@ S090_100 =
 
 # --- Words in the game's pictures ---
 RELOAD =    # the big blinking word when the gun is empty
+RELOAD_HINT =    # the panel above it: what to do to reload (point the gun away from the screen)
+TUTORIAL_FIRE =    # the tutorial's long panel (two sentences; \n splits the lines)
+TUTORIAL_PEDAL =    # the tutorial's short panel (step on the pedal)
