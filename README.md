@@ -37,3 +37,10 @@ To see what a subtitle says, look at it in your own copy of the game: a vcop3-re
 pictures from your installed game is planned. Please don't paste the original lines into this repository.
 
 Before sending changes, run `python3 tools/check.py`: it lists unknown IDs, broken lines and other mistakes.
+
+## License
+
+The translations are licensed under [Creative Commons Attribution-NonCommercial 4.0](LICENSE) (CC BY-NC 4.0):
+share and change them freely, with credit to the translators, but not commercially. By sending a translation you
+agree to release it under this license. The license covers the translators' own words only; Virtua Cop 3 and its
+script belong to their owners.
