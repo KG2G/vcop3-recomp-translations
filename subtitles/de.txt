@@ -259,7 +259,49 @@ S090_100 = Zurück an die Arbeit.
 
 
 # --- Words in the game's pictures ---
-RELOAD = NACHLADEN
 RELOAD_HINT = Richte die Waffe vom Bildschirm weg!
 TUTORIAL_FIRE = Vor euch lauert eine gefährliche Bedrohung.\nTretet aufs Pedal, um zu feuern!
 TUTORIAL_PEDAL = Tretet aufs Pedal!
+
+# --- So wird gespielt ---
+HOWTO_00 = Im Spiel erwarten dich immer wieder\n"E·S Attack"-Sequenzen.
+HOWTO_01 = Triff alle Ziele, bevor\ndie Zeit abläuft.
+HOWTO_02 = Bei manchen E·S Attacks\nbrauchen Ziele mehrere\nTreffer. Schieß auf sie,\nbis ihre Anzeige auf\nnull steht.
+HOWTO_03 = Bei E·S Attacks zählen\nTempo und Treffsicherheit.
+HOWTO_05 = Tritt aufs Pedal, um den\n"E·S Mode" zu starten.
+HOWTO_06 = Der E·S Mode schärft kurzzeitig\ndeine Sinne und Reflexe: Deine\nUmgebung scheint sich in\nZeitlupe zu bewegen.
+HOWTO_07 = In diesem Modus kannst du sogar\nanfliegende feindliche Kugeln\nsehen.
+HOWTO_08 = Achte auf rot markierte Kugeln,\ndenn diese treffen dich.\nDu kannst sie abschießen,\nbevor sie dich erreichen.
+HOWTO_09 = Im E·S Mode verbrauchst du\nE·S Energie. Wie viel noch da ist,\nzeigt die E·S Anzeige.
+HOWTO_10 = Ist die E·S Anzeige leer, kannst\ndu den E·S Mode nicht nutzen.
+HOWTO_11 = Für besiegte Gegner bekommst du\nein wenig E·S Energie zurück.
+HOWTO_13 = Wenn Polizisten oder Zivilisten\n{versehentlich getroffen} werden,
+HOWTO_14 = verlierst du ebenfalls ein Leben.
+HOWTO_15 = Sind alle Leben weg, ist das Spiel vorbei.
+HOWTO_16 = Leben
+HOWTO_17 = Ist die Munition\nverbraucht,
+HOWTO_18 = richte die Waffe vom\nBildschirm weg,
+HOWTO_19 = und sie wird\nnachgeladen.
+HOWTO_20 = Nachladen
+HOWTO_21 = {Die Zielerfassung}\nfindet Gegner von selbst.
+HOWTO_22 = Ist das Visier {rot},\ntrifft dich der feindliche Schuss.
+HOWTO_23 = Bei einem Treffer verlierst du ein Leben.
+HOWTO_24 = Zielerfassung
+HOWTO_25 = Schieß auf auftauchende {Itemkisten},
+HOWTO_26 = um {Leben} oder {Spezialwaffen} zu holen.
+HOWTO_27 = Eingesammelte {Spezialwaffen}\nwerden sofort ausgerüstet.
+HOWTO_28 = Drücke {die Waffenwechsel-Taste},
+HOWTO_29 = um die Waffe zu wechseln.
+HOWTO_30 = Wirst du mit einer Spezialwaffe\nvom Gegner getroffen,
+HOWTO_31 = verlierst du die Spezialwaffe.
+HOWTO_32 = Spezialwaffen haben nur\nbegrenzt Munition,
+HOWTO_33 = also wechsle die Waffe je\nnach Situation.
+HOWTO_34 = Waffenwechsel
+
+# --- Weitere Bilder ---
+CALIB_TITLE = Visier des Gun Controllers einstellen
+CALIB_HINT = Auf die Mitte der Zielscheibe zielen und abdrücken
+CALIB_ATTRACT = Kalibrieren: nach dem Spielstart die Waffe auf den Bildschirm richten und aufs Pedal treten.
+NAME_ENTRY = Mit dem Pedal gehst du die Buchstaben durch.\nDie Waffenwechsel-Taste kehrt die Richtung um.
+QTE_1 = Triff die Ziele rechtzeitig!
+QTE_2 = Ein Fehler im Einsatz ist tödlich!
