@@ -2,21 +2,27 @@
 
 Fan translations of Virtua Cop 3's in-game text for [vcop3-recomp](https://github.com/KG2G/vcop3-recomp).
 
-The game's own subtitles are pictures. vcop3-recomp can hide a subtitle picture and draw a translated line in its
-place, in the same font as its menus. This repository holds those translated lines, one text file per language.
+The game's own subtitles are pictures. vcop3-recomp hides a subtitle picture and draws the translated line in its
+place, in the game's own subtitle style; the words in the game's pictures (the how-to-play panels, the calibration
+screen, ...) are repainted the same way. This repository holds those translations, one text file per language.
 
 **Nothing from the game is in here**: no pictures, no game files, and not the original English or Japanese lines.
 Only the subtitle IDs (like `N010_000`) and the translations people write.
 
-## Status
+## Using them
 
-Work in progress: the game side isn't released yet.
+The vcop3-recomp launcher downloads the pack for its menu language from here (Game files: "translation pack"), into
+`translations/<code>.txt` in the install folder. The game is in English without one; Japanese needs none (the game's
+own Japanese version is used).
+
+Languages: Deutsch (`de`), Français (`fr`), Español (`es`), Italiano (`it`), 한국어 (`ko`), Русский (`ru`),
+简体中文 (`zh`). They are machine-assisted first versions: corrections from native speakers are welcome.
 
 ## Files
 
 - `subtitles/_template.txt`: every subtitle ID and every word in the game's pictures (like `RELOAD`), empty. Copy it
   to start a language.
-- `subtitles/<code>.txt`: one language each, named by its code: `de`, `fr`, `es`, `it`, `ja`, `ko`, ...
+- `subtitles/<code>.txt`: one language each, named by its code: `de`, `fr`, `es`, `it`, `ko`, `ru`, `zh`, ...
 
 ## Format
 
